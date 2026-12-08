@@ -1,0 +1,512 @@
+[
+  {
+    "bill_id": "AB44",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB44/metadata.json"
+  },
+  {
+    "bill_id": "ACA1",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/ACA1/metadata.json"
+  },
+  {
+    "bill_id": "SR6",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SR6/metadata.json"
+  },
+  {
+    "bill_id": "AB17",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB17/metadata.json"
+  },
+  {
+    "bill_id": "HR2",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/HR2/metadata.json"
+  },
+  {
+    "bill_id": "SB28",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB28/metadata.json"
+  },
+  {
+    "bill_id": "AB40",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB40/metadata.json"
+  },
+  {
+    "bill_id": "SB7",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB7/metadata.json"
+  },
+  {
+    "bill_id": "AB20",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB20/metadata.json"
+  },
+  {
+    "bill_id": "AB4",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB4/metadata.json"
+  },
+  {
+    "bill_id": "AB43",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB43/metadata.json"
+  },
+  {
+    "bill_id": "AB28",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB28/metadata.json"
+  },
+  {
+    "bill_id": "SB6",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB6/metadata.json"
+  },
+  {
+    "bill_id": "AB12",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB12/metadata.json"
+  },
+  {
+    "bill_id": "AB15",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB15/metadata.json"
+  },
+  {
+    "bill_id": "SB23",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB23/metadata.json"
+  },
+  {
+    "bill_id": "AB32",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB32/metadata.json"
+  },
+  {
+    "bill_id": "SR5",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SR5/metadata.json"
+  },
+  {
+    "bill_id": "AB16",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB16/metadata.json"
+  },
+  {
+    "bill_id": "SB19",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB19/metadata.json"
+  },
+  {
+    "bill_id": "SB27",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB27/metadata.json"
+  },
+  {
+    "bill_id": "AB31",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB31/metadata.json"
+  },
+  {
+    "bill_id": "HR3",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/HR3/metadata.json"
+  },
+  {
+    "bill_id": "AB29",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB29/metadata.json"
+  },
+  {
+    "bill_id": "AB27",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB27/metadata.json"
+  },
+  {
+    "bill_id": "AB21",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB21/metadata.json"
+  },
+  {
+    "bill_id": "SB20",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB20/metadata.json"
+  },
+  {
+    "bill_id": "SB25",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB25/metadata.json"
+  },
+  {
+    "bill_id": "SB34",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB34/metadata.json"
+  },
+  {
+    "bill_id": "SB21",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB21/metadata.json"
+  },
+  {
+    "bill_id": "AB26",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB26/metadata.json"
+  },
+  {
+    "bill_id": "AB7",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB7/metadata.json"
+  },
+  {
+    "bill_id": "AB24",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB24/metadata.json"
+  },
+  {
+    "bill_id": "AB45",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB45/metadata.json"
+  },
+  {
+    "bill_id": "SB30",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB30/metadata.json"
+  },
+  {
+    "bill_id": "ACR2",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/ACR2/metadata.json"
+  },
+  {
+    "bill_id": "AB34",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB34/metadata.json"
+  },
+  {
+    "bill_id": "AB18",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB18/metadata.json"
+  },
+  {
+    "bill_id": "SB32",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB32/metadata.json"
+  },
+  {
+    "bill_id": "AB51",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB51/metadata.json"
+  },
+  {
+    "bill_id": "AB1",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB1/metadata.json"
+  },
+  {
+    "bill_id": "ACR3",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/ACR3/metadata.json"
+  },
+  {
+    "bill_id": "AB22",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB22/metadata.json"
+  },
+  {
+    "bill_id": "SB3",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB3/metadata.json"
+  },
+  {
+    "bill_id": "AB9",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB9/metadata.json"
+  },
+  {
+    "bill_id": "SB29",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB29/metadata.json"
+  },
+  {
+    "bill_id": "SR2",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SR2/metadata.json"
+  },
+  {
+    "bill_id": "SB35",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB35/metadata.json"
+  },
+  {
+    "bill_id": "SB12",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB12/metadata.json"
+  },
+  {
+    "bill_id": "SB1",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB1/metadata.json"
+  },
+  {
+    "bill_id": "AB14",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB14/metadata.json"
+  },
+  {
+    "bill_id": "AB23",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB23/metadata.json"
+  },
+  {
+    "bill_id": "AB42",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB42/metadata.json"
+  },
+  {
+    "bill_id": "AB52",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB52/metadata.json"
+  },
+  {
+    "bill_id": "AB49",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB49/metadata.json"
+  },
+  {
+    "bill_id": "AB35",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB35/metadata.json"
+  },
+  {
+    "bill_id": "SB17",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB17/metadata.json"
+  },
+  {
+    "bill_id": "SCR2",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SCR2/metadata.json"
+  },
+  {
+    "bill_id": "AB6",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB6/metadata.json"
+  },
+  {
+    "bill_id": "SCR1",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SCR1/metadata.json"
+  },
+  {
+    "bill_id": "AB50",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB50/metadata.json"
+  },
+  {
+    "bill_id": "AB30",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB30/metadata.json"
+  },
+  {
+    "bill_id": "SB15",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB15/metadata.json"
+  },
+  {
+    "bill_id": "SB5",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB5/metadata.json"
+  },
+  {
+    "bill_id": "SB9",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB9/metadata.json"
+  },
+  {
+    "bill_id": "AB33",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB33/metadata.json"
+  },
+  {
+    "bill_id": "SB33",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB33/metadata.json"
+  },
+  {
+    "bill_id": "AB13",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB13/metadata.json"
+  },
+  {
+    "bill_id": "AB11",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB11/metadata.json"
+  },
+  {
+    "bill_id": "AB41",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB41/metadata.json"
+  },
+  {
+    "bill_id": "SB24",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB24/metadata.json"
+  },
+  {
+    "bill_id": "SB10",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB10/metadata.json"
+  },
+  {
+    "bill_id": "SR1",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SR1/metadata.json"
+  },
+  {
+    "bill_id": "SB2",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB2/metadata.json"
+  },
+  {
+    "bill_id": "AB46",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB46/metadata.json"
+  },
+  {
+    "bill_id": "SB31",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB31/metadata.json"
+  },
+  {
+    "bill_id": "SB26",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB26/metadata.json"
+  },
+  {
+    "bill_id": "AB2",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB2/metadata.json"
+  },
+  {
+    "bill_id": "AB5",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB5/metadata.json"
+  },
+  {
+    "bill_id": "SB13",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB13/metadata.json"
+  },
+  {
+    "bill_id": "AB36",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB36/metadata.json"
+  },
+  {
+    "bill_id": "SB22",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB22/metadata.json"
+  },
+  {
+    "bill_id": "ACR1",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/ACR1/metadata.json"
+  },
+  {
+    "bill_id": "AB47",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB47/metadata.json"
+  },
+  {
+    "bill_id": "SB14",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB14/metadata.json"
+  },
+  {
+    "bill_id": "SR3",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SR3/metadata.json"
+  },
+  {
+    "bill_id": "AB48",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB48/metadata.json"
+  },
+  {
+    "bill_id": "HR1",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/HR1/metadata.json"
+  },
+  {
+    "bill_id": "AB8",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB8/metadata.json"
+  },
+  {
+    "bill_id": "SB11",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB11/metadata.json"
+  },
+  {
+    "bill_id": "AB37",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB37/metadata.json"
+  },
+  {
+    "bill_id": "AB25",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB25/metadata.json"
+  },
+  {
+    "bill_id": "AB38",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB38/metadata.json"
+  },
+  {
+    "bill_id": "SR4",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SR4/metadata.json"
+  },
+  {
+    "bill_id": "AB10",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB10/metadata.json"
+  },
+  {
+    "bill_id": "AB3",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB3/metadata.json"
+  },
+  {
+    "bill_id": "SB8",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB8/metadata.json"
+  },
+  {
+    "bill_id": "SB16",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB16/metadata.json"
+  },
+  {
+    "bill_id": "SB4",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB4/metadata.json"
+  },
+  {
+    "bill_id": "AB39",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB39/metadata.json"
+  },
+  {
+    "bill_id": "AB19",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/AB19/metadata.json"
+  },
+  {
+    "bill_id": "SB18",
+    "reason": "download_failed",
+    "metadata_file": "/home/runner/work/ca-20272028/ca-20272028/country:us/state:ca/sessions/20272028/bills/SB18/metadata.json"
+  }
+]
