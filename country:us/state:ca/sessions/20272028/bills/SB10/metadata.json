@@ -43,6 +43,16 @@
       "_processing": {
         "log_file_created": "2026-12-08T19:28:09Z"
       }
+    },
+    {
+      "description": "From printer. May be acted upon on or after January 7.",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T22:18:23Z"
+      }
     }
   ],
   "sponsorships": [
@@ -102,7 +112,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T19:28:09Z",
+    "logs_latest_update": "2026-12-09T22:18:23Z",
     "text_extraction_unavailable": {
       "reason": "download_failed",
       "checked_at": "2026-12-08T19:59:59.516602Z"
