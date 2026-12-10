@@ -50,6 +50,16 @@
       "_processing": {
         "log_file_created": "2026-12-08T19:28:09Z"
       }
+    },
+    {
+      "description": "(Corrected December 9).",
+      "date": "2026-12-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T23:59:00Z"
+      }
     }
   ],
   "sponsorships": [
@@ -129,7 +139,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T19:28:09Z",
+    "logs_latest_update": "2026-12-10T23:59:00Z",
     "text_extraction_unavailable": {
       "reason": "download_failed",
       "checked_at": "2026-12-08T20:00:26.255619Z"
